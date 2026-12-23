@@ -22,7 +22,7 @@ namespace APILayer.DIConfigs
             IHostBuilder host)
         {
             services.AddCors(options => options.AddDefaultPolicy(builder => builder
-            .AllowAnyMethod().AllowAnyHeader().AllowAnyOrigin().AllowCredentials()));
+            .AllowAnyMethod().AllowAnyHeader().AllowAnyOrigin()));
 
             services.AddControllers();
 
