@@ -26,13 +26,13 @@ jobs:
           dotnet-version: '11.0.x'
 
       - name: Restore dependencies
-        run: dotnet restore IntegraERP.sln
+        run: dotnet restore IntegraERP.slnx
 
       - name: Build solution
-        run: dotnet build IntegraERP.sln -c Release --no-restore
+        run: dotnet build IntegraERP.slnx -c Release --no-restore
 
       - name: Run tests
-        run: dotnet test IntegraERP.sln -c Release --no-build --verbosity normal
+        run: dotnet test IntegraERP.slnx -c Release --no-build --verbosity normal
 
   cd:
     name: Continuous Delivery
