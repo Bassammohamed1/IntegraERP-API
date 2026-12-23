@@ -1,0 +1,1 @@
+12/23/2026 23:21:32 +02:00 Pending model changes were detected for context '"AppDbContext"', but the model snapshot was created with EF Core version '"10.0.16"'. These changes may be caused by improvements in snapshot generation in newer versions of EF Core. Consider adding an empty migration to regenerate the snapshot.
