@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net11.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Hangfire" Version="1.8.25" />
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.1" />
+
+		<PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="11.0.1" />
+
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="11.0.1" />
+
+		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.1" />
+
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="11.0.1">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+
+		<PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\ApplicationLayer\ApplicationLayer.csproj" />
+		<ProjectReference Include="..\DomainLayer\DomainLayer.csproj" />
+	</ItemGroup>
+
+</Project>

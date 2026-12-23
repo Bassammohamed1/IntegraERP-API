@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="APILayer/APILayer.csproj" />
+  <Project Path="ApplicationLayer/ApplicationLayer.csproj" />
+  <Project Path="DomainLayer/DomainLayer.csproj" />
+  <Project Path="InfrastructureLayer/InfrastructureLayer.csproj" />
+  <Project Path="IntegraERPTests/IntegraERPTests.csproj" Id="ddb70d9b-9cac-47e8-b2f0-95d6c85052dc" />
+</Solution>

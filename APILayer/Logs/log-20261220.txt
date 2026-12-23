@@ -1,0 +1,30 @@
+12/20/2026 15:36:02 +02:00 Start installing Hangfire SQL objects...
+12/20/2026 15:36:04 +02:00 Hangfire SQL objects installed.
+12/20/2026 15:36:06 +02:00 Starting Hangfire Server using job storage: 'SQL Server: (localdb)\ProjectModels@IntegraERP'
+12/20/2026 15:36:06 +02:00 Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+12/20/2026 15:36:06 +02:00 Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+12/20/2026 15:36:06 +02:00 Server bassam:22292:1cdecc66 successfully announced in 12.2218 ms
+12/20/2026 15:36:06 +02:00 Server bassam:22292:1cdecc66 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+12/20/2026 15:36:06 +02:00 2 servers were removed due to timeout
+12/20/2026 15:36:06 +02:00 Server bassam:22292:1cdecc66 all the dispatchers started
+12/20/2026 15:36:08 +02:00 Stock alert job started at: 12/20/2026 3:36:08 PM
+12/20/2026 15:39:54 +02:00 Start installing Hangfire SQL objects...
+12/20/2026 15:39:54 +02:00 Hangfire SQL objects installed.
+12/20/2026 15:39:54 +02:00 Starting Hangfire Server using job storage: 'SQL Server: (localdb)\ProjectModels@IntegraERP'
+12/20/2026 15:39:54 +02:00 Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+12/20/2026 15:39:54 +02:00 Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+12/20/2026 15:39:54 +02:00 Server bassam:27732:73c4fae6 successfully announced in 13.7066 ms
+12/20/2026 15:39:54 +02:00 Server bassam:27732:73c4fae6 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+12/20/2026 15:39:55 +02:00 Server bassam:27732:73c4fae6 all the dispatchers started
+12/20/2026 15:40:22 +02:00 Server bassam:27732:73c4fae6 caught stopping signal...
+12/20/2026 15:40:22 +02:00 Server bassam:27732:73c4fae6 All dispatchers stopped
+12/20/2026 15:40:22 +02:00 Server bassam:27732:73c4fae6 successfully reported itself as stopped in 6.2274 ms
+12/20/2026 15:40:22 +02:00 Server bassam:27732:73c4fae6 has been stopped in total 185.1146 ms

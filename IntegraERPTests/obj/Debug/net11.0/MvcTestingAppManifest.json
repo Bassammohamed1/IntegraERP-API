@@ -1,0 +1,6 @@
+{
+  "APILayer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\My Projects\\IntegraERP-API\\APILayer",
+  "ApplicationLayer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\My Projects\\IntegraERP-API\\ApplicationLayer",
+  "DomainLayer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\My Projects\\IntegraERP-API\\DomainLayer",
+  "InfrastructureLayer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\My Projects\\IntegraERP-API\\InfrastructureLayer"
+}

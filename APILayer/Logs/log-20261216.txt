@@ -1,0 +1,14 @@
+2026-12-16 17:43:22.983 +02:00 [INF] Start installing Hangfire SQL objects...
+2026-12-16 17:43:24.894 +02:00 [INF] Hangfire SQL objects installed.
+2026-12-16 17:43:25.605 +02:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: (localdb)\ProjectModels@IntegraERP'
+2026-12-16 17:43:25.607 +02:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-12-16 17:43:25.608 +02:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-12-16 17:43:25.627 +02:00 [INF] Server bassam:1304:22b769d6 successfully announced in 10.8062 ms
+2026-12-16 17:43:25.631 +02:00 [INF] Server bassam:1304:22b769d6 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-12-16 17:43:25.636 +02:00 [INF] Server bassam:1304:22b769d6 all the dispatchers started
+2026-12-16 17:43:25.638 +02:00 [INF] 3 servers were removed due to timeout
+2026-12-16 17:43:27.353 +02:00 [INF] Stock alert job started at: 12/16/2026 5:43:27 PM

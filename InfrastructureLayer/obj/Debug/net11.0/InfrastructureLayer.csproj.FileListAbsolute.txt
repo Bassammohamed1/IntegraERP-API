@@ -1,0 +1,17 @@
+E:\My Projects\IntegraERP-API\InfrastructureLayer\bin\Debug\net11.0\InfrastructureLayer.deps.json
+E:\My Projects\IntegraERP-API\InfrastructureLayer\bin\Debug\net11.0\InfrastructureLayer.dll
+E:\My Projects\IntegraERP-API\InfrastructureLayer\bin\Debug\net11.0\InfrastructureLayer.pdb
+E:\My Projects\IntegraERP-API\InfrastructureLayer\bin\Debug\net11.0\ApplicationLayer.dll
+E:\My Projects\IntegraERP-API\InfrastructureLayer\bin\Debug\net11.0\DomainLayer.dll
+E:\My Projects\IntegraERP-API\InfrastructureLayer\bin\Debug\net11.0\ApplicationLayer.pdb
+E:\My Projects\IntegraERP-API\InfrastructureLayer\bin\Debug\net11.0\DomainLayer.pdb
+E:\My Projects\IntegraERP-API\InfrastructureLayer\obj\Debug\net11.0\InfrastructureLayer.csproj.AssemblyReference.cache
+E:\My Projects\IntegraERP-API\InfrastructureLayer\obj\Debug\net11.0\InfrastructureLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\My Projects\IntegraERP-API\InfrastructureLayer\obj\Debug\net11.0\InfrastructureLayer.AssemblyInfoInputs.cache
+E:\My Projects\IntegraERP-API\InfrastructureLayer\obj\Debug\net11.0\InfrastructureLayer.AssemblyInfo.cs
+E:\My Projects\IntegraERP-API\InfrastructureLayer\obj\Debug\net11.0\InfrastructureLayer.csproj.CoreCompileInputs.cache
+E:\My Projects\IntegraERP-API\InfrastructureLayer\obj\Debug\net11.0\Infrastr.B5BC0072.Up2Date
+E:\My Projects\IntegraERP-API\InfrastructureLayer\obj\Debug\net11.0\InfrastructureLayer.dll
+E:\My Projects\IntegraERP-API\InfrastructureLayer\obj\Debug\net11.0\refint\InfrastructureLayer.dll
+E:\My Projects\IntegraERP-API\InfrastructureLayer\obj\Debug\net11.0\InfrastructureLayer.pdb
+E:\My Projects\IntegraERP-API\InfrastructureLayer\obj\Debug\net11.0\ref\InfrastructureLayer.dll
