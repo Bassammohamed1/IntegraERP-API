@@ -1,27 +1,16 @@
-# 🏭 Integra ERP — Manufacturing Enterprise Resource Planning API
+# 🏭 Integra ERP — Manufacturing Enterprise Resource Planning System
 
-**Integra ERP** is a manufacturing-focused Enterprise Resource Planning (ERP) system built with **ASP.NET Core Web API and C#**, designed to organize and manage essential business operations through a centralized backend system.
+**Integra ERP** is a manufacturing-focused Enterprise Resource Planning system built using **ASP.NET Core Web API, C#, and SQL Server**. It provides a centralized backend solution for managing and connecting essential business operations, including procurement, inventory, manufacturing, sales, invoicing, payments, and accounting.
 
-The system models the core processes of a manufacturing business, connecting inventory, procurement, production, sales, and financial management.
+Unlike conventional CRUD-based applications, Integra ERP incorporates real-world business workflows that coordinate multiple entities and ensure consistency across interconnected business operations.
 
-Rather than treating these areas as isolated CRUD operations, Integra ERP is designed around business entities, relationships, and workflows that maintain consistency across different operational modules.
+The project emphasizes clean architecture, domain modeling, business logic, automated testing, and maintainable backend development.
 
-## 🎯 Project Objectives
-
-- Centralize essential manufacturing business operations.
-- Manage finished products and raw materials.
-- Track inventory across multiple warehouses.
-- Organize procurement and goods receiving.
-- Manage production orders and material consumption.
-- Support sales, invoicing, and payment management.
-- Maintain financial records through accounting entities and journal entries.
-- Build a maintainable and extensible backend architecture.
-
-## ✨ Core Modules & Features
+## 🚀 Core Modules & Features
 
 ### 📦 1. Product & Raw Material Management
 
-Manage the items required by manufacturing operations.
+Manage finished products and the raw materials required for manufacturing.
 
 **Products:**
 - Product information and categorization.
@@ -36,192 +25,256 @@ Manage the items required by manufacturing operations.
 - Minimum stock level.
 - Reserved quantity.
 
-**Advantages:**
-- Separates finished products from production materials.
-- Establishes the foundation for manufacturing calculations.
-- Supports inventory monitoring and stock planning.
-- Provides visibility into material availability and product costs.
+**Business Advantages:**
+- Distinguishes finished goods from production materials.
+- Establishes material requirements for manufacturing.
+- Supports stock monitoring and production planning.
+- Provides the foundation for product cost calculations.
 
 ### 🏬 2. Multi-Warehouse Inventory Management
 
-Manage inventory across multiple warehouses while maintaining separate stock records for each warehouse.
+Manage inventory across multiple warehouses while maintaining independent stock records.
 
-Key capabilities include:
+**Implemented capabilities:**
 - Warehouse management.
-- Stock tracking by warehouse and item.
+- Warehouse-specific stock tracking.
 - Stock transfers between warehouses.
 - Inventory movement records.
-- Different movement types for tracking stock changes.
+- Movement types for identifying inventory changes.
 
-**Advantages:**
+**Business Advantages:**
 - Provides visibility into stock distribution.
-- Prevents treating inventory across different warehouses as a single undifferentiated quantity.
+- Maintains separate inventory balances for different warehouses.
 - Improves inventory traceability.
-- Establishes a foundation for accurate stock reconciliation.
+- Supports accurate stock movement tracking.
 
-### 🛒 3. Procurement & Purchasing
+### 🛒 3. Procurement & Purchasing Management
 
-Manage the purchasing side of manufacturing operations.
+Manage the procurement process from purchasing orders to receiving purchased goods.
 
-The purchasing domain covers:
-- Suppliers.
-- Purchase orders.
+**Implemented workflows:**
+- Supplier management.
+- Purchase order management.
 - Purchase order items.
 - Goods receiving.
-- Purchasing-related records.
+- Purchasing-related CRUD operations.
 
-**Advantages:**
-- Organizes the acquisition of raw materials.
-- Connects suppliers and purchased materials with inventory operations.
-- Provides a structured foundation for tracking incoming goods.
-- Helps maintain a clear purchasing history.
+**Business Advantages:**
+- Organizes the procurement process.
+- Connects purchased materials with inventory operations.
+- Supports tracking incoming goods.
+- Establishes a structured purchasing workflow.
 
 ### 🏭 4. Manufacturing & Production Management
 
-Represent manufacturing operations through production orders and Bills of Materials.
+Manage manufacturing operations through production orders and Bills of Materials.
 
-Key concepts include:
-- Production orders.
-- Production order items.
+**Implemented workflows:**
+- Production order creation and management.
+- Production order status tracking.
 - Bill of Materials (BOM).
-- Raw material requirements.
-- Material consumption.
-- Production status tracking.
-- Finished product output.
+- Raw material consumption.
+- Production-related inventory operations.
 
-**Advantages:**
-- Connects production requirements with raw material inventory.
-- Establishes traceability between production orders and materials.
-- Supports production planning.
-- Provides a foundation for calculating manufacturing costs.
+**Business Advantages:**
+- Connects production requirements with raw material availability.
+- Tracks materials consumed during manufacturing.
+- Establishes traceability between production orders and inventory operations.
+- Connects manufacturing operations with finished-product inventory.
 
-### 📊 5. Inventory Monitoring & Stock Control
+### 📊 5. Inventory Control & Stock Operations
 
-Support inventory monitoring through stock quantities, reservations, and minimum stock levels.
+Implement business-oriented inventory operations beyond basic stock CRUD.
 
-Important business scenarios include:
-- Monitoring raw materials against minimum stock levels.
-- Identifying products with zero available stock.
-- Tracking reserved quantities.
-- Recording inventory movements.
-- Maintaining separate warehouse stock balances.
+**Implemented capabilities:**
+- Stock reservation.
+- Order confirmation.
+- Warehouse stock transfers.
+- Inventory movement tracking.
+- Raw material quantity management.
+- Reserved quantity management.
 
-**Advantages:**
-- Helps identify potential shortages.
-- Improves visibility into material availability.
-- Supports better inventory planning.
-- Reduces the risk of making operational decisions using outdated stock information.
+**Business Advantages:**
+- Supports inventory allocation for customer orders.
+- Helps prevent inconsistent stock operations.
+- Maintains visibility into stock movements.
+- Connects sales and manufacturing workflows with inventory management.
 
-### 🧾 6. Sales Management
+### 🧾 6. Sales & Delivery Management
 
-Represent customer sales operations through:
-- Customers.
-- Sales orders.
+Manage customer orders and their related operational processes.
+
+**Implemented workflows:**
+- Customer management.
+- Sales order management.
 - Sales order items.
-- Order statuses.
-- Sales-related records.
+- Order confirmation.
+- Stock reservation.
+- Sales and delivery workflows.
 
-**Advantages:**
-- Organizes customer orders.
-- Connects sales operations with product and inventory data.
-- Establishes the foundation for order confirmation, stock reservation, and delivery workflows.
+**Business Advantages:**
+- Connects customer orders with inventory availability.
+- Supports controlled order processing.
+- Links sales operations with stock reservation and delivery.
+- Provides a structured order fulfillment process.
 
 ### 💳 7. Invoicing & Payment Management
 
 Manage financial transactions associated with business operations.
 
-Key concepts include:
-- Invoices.
-- Payments.
+**Implemented capabilities:**
+- Invoice management.
+- Payment processing.
 - Payment methods.
 - Payment statuses.
 - Payment-related records.
 
-**Advantages:**
-- Separates invoice records from payment transactions.
-- Supports tracking outstanding and completed payments.
-- Provides a structured foundation for financial reconciliation.
-- Connects operational transactions with financial records.
+**Business Advantages:**
+- Organizes customer invoicing and payment records.
+- Supports tracking payment transactions and their statuses.
+- Establishes connections between operational transactions and financial records.
 
 ### 📚 8. Accounting & Journal Entries
 
-Represent accounting operations through a structured chart of accounts and journal entries.
+Implement accounting concepts to represent and manage financial transactions.
 
-Key concepts include:
+**Implemented capabilities:**
 - Chart of Accounts.
 - Account types.
 - Account balances.
 - Journal entries.
 - Debit and credit entries.
-- Journal entry statuses.
+- Journal entry status management.
+- Journal entry posting.
+- Journal entry reversal.
 
-**Advantages:**
-- Establishes a structured representation of financial accounts.
-- Supports double-entry accounting concepts.
-- Provides a foundation for tracking financial transactions.
-- Helps maintain traceability between business operations and accounting records.
+**Business Advantages:**
+- Applies double-entry accounting concepts.
+- Supports structured financial recordkeeping.
+- Provides traceability for accounting transactions.
+- Supports controlled posting and reversal of journal entries.
 
-## ⚙️ Business Operations
+## 🔄 Business Workflows
 
-Integra ERP is designed to support business operations beyond basic entity management.
+One of the main strengths of Integra ERP is the implementation of interconnected business operations.
 
-Examples of important operational scenarios include:
+The following workflows are implemented:
 
-| Operation | Business purpose |
-|---|---|
-| Confirm Order | Move an eligible order into its confirmed state. |
-| Cancel Order | Cancel an order according to its business rules. |
-| Receive Goods | Record received purchasing items. |
-| Reserve Stock | Reserve available inventory for an order. |
-| Transfer Stock | Move inventory between warehouses. |
-| Create Production Order | Represent a manufacturing requirement. |
-| Consume Materials | Record raw materials used in production. |
-| Record Payment | Track payment transactions and their status. |
-| Post Journal Entry | Represent the accounting posting process. |
+### Purchasing & Goods Receiving
 
-These operations are intended to enforce business rules and maintain consistency between related records.
+```text
+Supplier
+   |
+   v
+Purchase Order
+   |
+   v
+Purchase Order Items
+   |
+   v
+Goods Receiving
+   |
+   v
+Inventory Update
+```
+
+### Sales & Order Fulfillment
+
+```text
+Customer
+   |
+   v
+Sales Order
+   |
+   v
+Order Confirmation
+   |
+   v
+Stock Reservation
+   |
+   v
+Delivery
+```
+
+### Manufacturing & Material Consumption
+
+```text
+Production Order
+   |
+   v
+Bill of Materials
+   |
+   v
+Raw Material Requirements
+   |
+   v
+Material Consumption
+   |
+   v
+Production Output
+```
+
+### Accounting Workflow
+
+```text
+Business Transactions
+        |
+        v
+   Journal Entry
+        |
+        v
+      Draft
+        |
+        v
+     Posting
+        |
+        v
+  Account Balances
+```
+
+Journal entry reversal is also supported to handle accounting corrections through a controlled reversal operation.
 
 ## 🏗️ Architecture — Onion Architecture
 
 Integra ERP follows **Onion Architecture**, emphasizing separation of concerns, dependency inversion, and maintainable application design.
 
-### Project Structure
+### Solution Structure
 
 ```text
 IntegraERP/
 │
 ├── APILayer/
-│   └── Controllers, API configuration,
-│       middleware and HTTP endpoints
+│   └── Controllers and HTTP endpoints
 │
 ├── ApplicationLayer/
-│   └── Business services, interfaces,
-│       requests, responses and validation
+│   └── Services, interfaces,
+│       requests and application logic
 │
 ├── DomainLayer/
 │   └── Domain models, entities and enums
 │
 ├── InfrastructureLayer/
 │   └── Repository implementations,
-│       Unit of Work and database access
+│       Unit of Work and persistence
 │
 ├── IntegraERPTests/
-│   └── Automated tests
+│   └── Automated unit and integration tests
 │
 ├── .github/
 │   └── workflows/
 │
 ├── Dockerfile
 ├── docker-compose.yml
+│
 └── IntegraERP.slnx
 ```
 
 ### Layer Responsibilities
 
 **Domain Layer**
-- Contains the core domain entities and business concepts.
+- Contains core domain entities and business concepts.
 - Defines the fundamental business structure.
-- Remains independent of infrastructure concerns.
+- Remains independent of infrastructure implementations.
 
 **Application Layer**
 - Contains application services and business operations.
@@ -230,131 +283,138 @@ IntegraERP/
 
 **Infrastructure Layer**
 - Implements data access abstractions.
-- Handles persistence and database communication.
+- Handles database communication and persistence.
 - Provides concrete repository and Unit of Work implementations.
 
 **API Layer**
 - Exposes RESTful HTTP endpoints.
-- Handles incoming requests and responses.
-- Connects the presentation/API boundary with application services.
+- Handles incoming requests and HTTP responses.
+- Connects API controllers with application services.
 
-### Dependency Direction
+### Design Patterns & Principles
 
-The architecture follows dependency inversion:
-
-```text
-API Layer
-   |
-   v
-Application Layer
-   ^
-   |
-Infrastructure Layer
-
-Domain Layer
-   ^
-   |
-Application Layer
-```
-
-The core principle is that business abstractions should not depend on infrastructure implementations.
-
-### Design Patterns
-
-- **Repository Pattern:** Separates data access responsibilities from application logic.
+- **Onion Architecture:** Organizes the application around its core domain.
+- **Repository Pattern:** Separates data access from application logic.
 - **Unit of Work Pattern:** Coordinates persistence operations across repositories.
-- **Dependency Injection:** Provides loosely coupled dependencies.
-- **Service Layer:** Encapsulates application operations and business rules.
+- **Dependency Injection:** Promotes loose coupling and testability.
+- **Separation of Concerns:** Keeps responsibilities organized across layers.
+- **Dependency Inversion:** Makes core application abstractions independent of infrastructure implementations.
 
-## 🧪 Testing
+## 🧪 Automated Testing
 
-The repository includes a dedicated `IntegraERPTests` project.
+Integra ERP includes both unit tests and integration tests.
 
-Automated testing is an important part of the development process, providing a foundation for validating application behavior and protecting business logic as the system evolves.
+**Unit Testing**
+- Validates individual application components.
+- Tests business logic independently.
+- Uses isolated dependencies to verify expected behavior.
+
+**Integration Testing**
+- Tests interactions between application components.
+- Validates API and application behavior across integrated boundaries.
+- Helps detect issues that isolated unit tests may not identify.
+
+Testing is an important part of maintaining application reliability as business workflows become more complex.
 
 ## 🐳 Docker & Containerization
 
-The repository includes:
-- Dockerfile.
-- Docker Compose configuration.
-- Docker ignore configuration.
+The repository includes Docker and Docker Compose configuration.
 
-These files provide a containerization setup for packaging and running the application and its configured dependencies.
+These provide a containerization setup for packaging and running the application and its configured dependencies.
 
 ## 🔄 CI/CD — GitHub Actions
 
-The project includes GitHub Actions workflows to support automated build and test processes.
+The project includes GitHub Actions workflows for automated build and testing.
 
-The CI/CD pipeline is intended to:
-- Build the solution.
-- Execute automated tests.
-- Validate changes through the development workflow.
-- Support Docker image building and publishing to GitHub Container Registry.
+The pipeline supports:
+- Automated solution builds.
+- Automated test execution.
+- Continuous validation of code changes.
+- Docker image building and publishing to GitHub Container Registry as part of the configured delivery workflow.
 
 ## 🛠️ Technology Stack
 
 | Category | Technology |
 |---|---|
-| Programming Language | C# |
-| Backend Framework | ASP.NET Core Web API |
+| Language | C# |
+| Backend | ASP.NET Core Web API |
 | Database | Microsoft SQL Server |
 | ORM | Entity Framework Core |
 | Architecture | Onion Architecture |
 | Design Patterns | Repository, Unit of Work |
 | Dependency Management | Dependency Injection |
+| Logging | Serilog |
+| API Documentation | Swagger / OpenAPI |
+| Validation | Data Annotations / FluentValidation |
+| Testing | Unit & Integration Testing |
+| Testing Framework | xUnit |
+| Mocking | FakeItEasy |
 | Containerization | Docker, Docker Compose |
 | CI/CD | GitHub Actions |
 | Container Registry | GitHub Container Registry |
-| Logging | Serilog |
-| Validation | Data Annotations / FluentValidation |
-| API Documentation | Swagger / OpenAPI |
-| Testing | IntegraERPTests project |
 
-## 🚀 Running the Project
+## 🚀 Getting Started
 
-1. Clone the repository:
+### Prerequisites
+
+- .NET SDK compatible with the solution.
+- Microsoft SQL Server.
+- Docker (optional).
+
+### Installation
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/Bassammohamed1/IntegraERP-API.git
 ```
 
-2. Open `IntegraERP.slnx` in Visual Studio.
+Navigate to the project directory and configure the database connection string.
 
-3. Configure the SQL Server connection string.
-
-4. Apply the Entity Framework Core database migrations:
+Apply the Entity Framework Core migrations:
 
 ```bash
 dotnet ef database update
 ```
 
-5. Run the API project.
+Build the solution:
 
-6. Open the Swagger UI to explore the available endpoints.
+```bash
+dotnet build
+```
 
-## 📌 Project Highlights
+Run the API project:
 
-Integra ERP demonstrates practical backend engineering concepts through a manufacturing-oriented business domain.
+```bash
+dotnet run
+```
 
-Its main engineering focus areas include:
+Open Swagger UI to explore the available API endpoints.
 
-- Enterprise domain modeling.
-- Business-oriented API design.
+## 💡 Engineering Highlights
+
+Integra ERP demonstrates practical backend engineering through:
+
+- Complex manufacturing domain modeling.
+- Interconnected business workflows.
+- Multi-warehouse inventory management.
+- Stock reservation and movement operations.
+- Production and material consumption workflows.
+- Double-entry accounting concepts.
+- Journal entry posting and reversal.
 - Onion Architecture and dependency inversion.
-- Repository and Unit of Work patterns.
-- Multi-warehouse inventory concepts.
-- Manufacturing and material management.
-- Financial and accounting domain modeling.
-- Containerization and CI/CD practices.
+- Unit and integration testing.
+- Docker containerization and CI/CD automation.
 
-## 🔮 Future Development
+## 🔮 Potential Future Enhancements
 
-The system can be extended with additional capabilities such as:
-- Advanced reporting and analytics.
-- More comprehensive automated integration testing.
-- Expanded inventory forecasting.
-- Advanced accounting reports.
-- Further performance and scalability improvements.
+Potential areas for further development include:
+
+- Advanced business reporting and analytics.
+- Inventory forecasting and demand planning.
+- Expanded financial reporting.
+- Performance monitoring and optimization.
+- Additional automated test coverage for edge cases.
 
 ---
 
